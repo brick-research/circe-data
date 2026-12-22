@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CIRCE-DATA project website</title>
+<meta name="claude:search" content="Website of CIRCE-DATA, a PRIN 2026 research project on measuring the circular economy transition in Italy and Europe. Visitors read about the research, explore an interactive 36-month work plan, meet the six university units on a map, filter planned outputs and find contacts. Cobalt blue, lilac and copper, with an illustrated loop of data sources. Also: project homepage, dissemination site.">
+<meta name="description" content="CIRCE-DATA builds the data, models and indicators needed to observe the circular economy transition across technologies, firms, workers, energy systems and territories.">
+<style>
+@font-face{font-family:Mona;src:url(fonts/mona-sans.woff2) format('woff2');font-weight:200 900;font-stretch:75% 125%;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f30);--ink:light-dark(#10153f,#efedfc);--mut:light-dark(#4a4f7c,#b7b5dc);--line:light-dark(#cfcbe6,#343a72);--lilac:light-dark(#e6dff8,#1b1f52);--co:light-dark(#2335bd,#1c2a9c);--deep:light-dark(#17237f,#111a68);--link:light-dark(#2335bd,#aeb8ff);--cu:#ff8a4c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Mona,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2{font-stretch:118%;font-weight:750;line-height:1.06;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,56px)}h2{font-size:clamp(27px,3.3vw,40px)}h3{font-size:19px;font-weight:700;line-height:1.25}
+a{color:var(--link);text-underline-offset:3px}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
+.band{padding:clamp(44px,6vw,88px) max(16px,calc((100vw - 1240px)/2),4vw)}
+.lil{background:var(--lilac)}.cob{background:var(--co);color:#fff}.cob a{color:#fff}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:62ch}.m{color:var(--mut)}.s{font-size:15px}
+.two{display:grid;gap:28px clamp(28px,5vw,80px)}@media(min-width:900px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.prose p{max-width:66ch}.prose p+p{margin-top:1em}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:99px;background:var(--cu);color:#10153f!important;font-weight:700;text-decoration:none}
+.btn.o{background:none;color:inherit!important;box-shadow:inset 0 0 0 2px currentColor}
+.js .view{display:none}.js .view.on{display:block}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:var(--cu);color:#10153f;padding:10px}
+header{position:sticky;top:0;z-index:5;background:var(--co);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;padding:0 max(16px,calc((100vw - 1240px)/2),4vw)}
+.mark{display:flex;align-items:center;gap:10px;min-height:60px;color:#fff;text-decoration:none;font-weight:800;font-stretch:118%;font-size:18px;white-space:nowrap}
+nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav a{flex:none;color:#fff;text-decoration:none;padding:12px 12px;min-height:48px;font-size:15.5px;font-weight:550;border-bottom:4px solid transparent}
+nav a:hover{border-color:#ffffff66}nav a[aria-current]{border-color:var(--cu)}
+@media(max-width:819px){nav{margin:0 -12px;width:calc(100% + 24px)}nav a{padding:8px 11px;min-height:44px}.mark{min-height:50px}html{scroll-padding-top:104px}}
+</style>
+<a class="skip" href="#home">Skip to content</a>
+<header>
+<a class="mark" href="#home"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke-width="7"><circle cx="20" cy="20" r="14" stroke="#fff" stroke-dasharray="12.4 2.26" transform="rotate(-86 20 20)"/><path d="M20 6a14 14 0 0 1 11.6 6.2" stroke="#ff8a4c"/></g></svg>CIRCE-DATA</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#workplan">Work plan</a><a href="#team">Team</a><a href="#outputs">Outputs</a><a href="#news">News and contact</a></nav>
+</header>
+
+<main>
+<div class="view on" id="v-home">
+<style>
+.hero{display:grid;gap:24px 48px;align-items:center;padding-block:clamp(28px,3.5vw,52px)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}}
+.hero .lead{margin:20px 0 26px}.row{display:flex;flex-wrap:wrap;gap:12px}
+.loop{position:relative;width:100%;max-width:640px;margin:auto;aspect-ratio:1/1.02}
+.loop>svg{position:absolute;inset:0;width:100%;height:100%}
+.st{animation:go 5s linear infinite}@keyframes go{to{stroke-dashoffset:-88}}
+.ob{position:absolute;width:23.5%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;background:none}
+.ob svg{display:block;width:100%;height:100%;border-radius:50%;box-shadow:0 0 0 0 var(--cu);transition:box-shadow .2s}
+.ob span{position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#10153f;font-size:clamp(13px,1.25vw,15px);font-weight:700;line-height:1;padding:7px 11px;border-radius:99px}
+.ob[aria-pressed=true] svg{box-shadow:0 0 0 6px var(--cu)}.ob[aria-pressed=true] span{background:var(--cu)}.ob:hover svg{box-shadow:0 0 0 6px var(--cu)}
+.mid{position:absolute;left:50%;top:50%;width:43%;transform:translate(-50%,-50%);text-align:center;font-size:clamp(13.5px,1.35vw,17px);line-height:1.35}
+.mid b{display:block;font-size:1.25em;font-stretch:112%;line-height:1.12;margin-bottom:.45em}
+#say{display:none}@media(max-width:600px){.mid{width:30%;font-size:15px;font-weight:650}.mid>*{display:none!important}.mid::after{content:'Tap a source to see what it reveals'}#say{display:block;text-align:center;margin-top:18px;min-height:6em}#say b{display:block;font-size:20px;line-height:1.2;margin-bottom:4px}}
+</style>
+<section class="band cob hero">
+<div>
+<h1>Making the circular transition measurable</h1>
+<p class="lead">The circular economy is expected to deliver competitiveness, lower emissions and less dependence on imported materials. Much of it cannot yet be observed. CIRCE-DATA is a three-year project by six Italian universities to build the data, models and indicators that show where the transition is happening and where it is stuck.</p>
+<div class="row"><a class="btn" href="#research">See the research</a><a class="btn o" href="#outputs">Planned outputs</a></div>
+</div>
+<div><div class="loop" id="loop" role="group" aria-label="Six data traces left by the circular economy">
+<svg viewBox="0 0 640 653" aria-hidden="true"><g fill="none"><circle cx="320" cy="320" r="222" stroke="#121b6b" stroke-width="58" transform="translate(0 7)"/><circle cx="320" cy="320" r="222" stroke="#3b4fe0" stroke-width="58"/><circle cx="320" cy="320" r="222" stroke="#17237f" stroke-width="40"/><circle class="st" cx="320" cy="320" r="231" stroke="#ff8a4c" stroke-width="13" stroke-linecap="round" stroke-dasharray="9 35"/><circle class="st" cx="320" cy="320" r="212" stroke="#cdbdf2" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 42"/></g></svg>
+<div class="mid" id="mid" aria-live="polite"></div>
+</div><p id="say"></p></div>
+</section>
+
+<style>
+.qs{margin-top:32px;border-top:2px solid var(--ink)}
+.qs a{display:grid;gap:2px 28px;padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.qs strong{font-size:clamp(19px,2vw,25px);font-weight:650;line-height:1.2}.qs a:hover strong{text-decoration:underline;text-decoration-thickness:2px}
+.qs em{font-style:normal;font-weight:700;white-space:nowrap}
+@media(min-width:900px){.qs a{grid-template-columns:minmax(0,6fr) minmax(0,5fr) 92px;align-items:baseline}.qs em{text-align:right}}
+</style>
+<section class="band">
+<div class="two"><h2>Seven questions we intend to answer</h2><p class="lead">Ministries, regions and firms are investing in circularity without knowing how to tell progress from promise. Each question below has an indicator behind it and a month in the 36-month project when the first evidence is due.</p></div>
+<div class="qs" id="qs"></div>
+</section>
+
+<style>
+.ph{display:grid;grid-template-columns:repeat(36,minmax(0,1fr));margin-top:36px;row-gap:10px}
+.ph div{padding:14px clamp(8px,1.4vw,20px);border-radius:10px;background:var(--co);color:#fff;font-weight:700;font-size:clamp(14px,1.5vw,18px);line-height:1.2}
+.ph span{display:block;font-weight:450;font-size:14px;margin-top:3px}
+.pt{display:grid;gap:24px 40px;margin-top:26px}@media(min-width:760px){.pt{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pt h3{margin-bottom:6px}
+</style>
+<section class="band lil">
+<div class="two"><h2>Evidence first, tools second</h2><p class="lead">Dashboards and policy roadmaps come last on purpose. Stakeholders are invited to test them only once the indicators underneath have been validated.</p></div>
+<div class="ph" aria-hidden="true"><div style="grid-column:1/10;background:var(--deep)">Set up<span>1–9</span></div><div style="grid-column:10/25">Measure<span>10–24</span></div><div style="grid-column:25/37;background:var(--cu);color:#10153f">Put to use<span>25–36</span></div></div>
+<div class="pt">
+<div><h3>Months 1 to 9</h3><p>Shared vocabularies, data access, ethics and data management, and the first text-analysis pipelines.</p></div>
+<div><h3>Months 10 to 24</h3><p>Indicators are produced, linked across sources, validated and used in models. First thematic results appear.</p></div>
+<div><h3>Months 25 to 36</h3><p>Dashboards, stakeholder testing, policy roadmaps, open documentation and final dissemination.</p></div>
+</div>
+</section>
+
+<style>.fund{display:grid;gap:26px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin-top:34px;border-top:2px solid var(--ink);padding-top:22px}.fund dt{color:var(--mut);font-size:15px}.fund dd{font-weight:650;font-size:20px;line-height:1.3}</style>
+<section class="band">
+<div class="two"><h2>A project of national interest</h2><p class="lead">CIRCE-DATA is funded by the Italian Ministry of University and Research (MUR) under the PRIN 2026 call for research projects of significant national interest.</p></div>
+<dl class="fund" id="fund"><div><dt>Full title</dt><dd>Circular Economy Data, Models and Indicators for Transition Analytics</dd></div><div><dt>Project code</dt><dd>2026PKE93N</dd></div><div><dt>Duration</dt><dd>36 months</dd></div><div><dt>Total project cost</dt><dd>€1,636,446</dd></div><div><dt>Coordinator</dt><dd>University of Ferrara, with Roma Tre University as co-coordinator</dd></div></dl>
+</section>
+</div>
+
+<div class="view" id="v-research">
+<style>.top{padding-block:clamp(40px,5vw,72px)}.top .lead{margin-top:18px}
+.obj{display:grid;gap:30px 40px;margin-top:34px}@media(min-width:760px){.obj{grid-template-columns:repeat(3,minmax(0,1fr))}}.obj h3{font-size:23px;margin-bottom:8px}
+.def{border-radius:14px;background:var(--co);color:#fff;padding:clamp(22px,3vw,40px);margin-top:44px;display:grid;gap:12px 48px}@media(min-width:900px){.def{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}.def h3{font-size:26px;font-stretch:112%}</style>
+<section class="band cob top"><h1>What can really be known about the circular economy?</h1><p class="lead">Policy treats circularity as a route to industrial resilience and strategic autonomy. The evidence still comes mostly from recycling rates and waste flows. We treat the data themselves as the research problem: which sources, with which biases, at what level of detail, checked how.</p></section>
+
+<section class="band">
+<div class="two"><h2>The gap between ambition and evidence</h2><div class="prose"><p>Renewables, batteries, semiconductors, grids and electric vehicles depend on critical raw materials, energy infrastructure and skills that Europe does not fully have. The Green Deal, the Critical Raw Materials Act and the Clean Industrial Deal all look to circularity as part of the answer.</p><p>Without reliable indicators it is hard to see where circular opportunities are emerging, which firms follow credible strategies, which skills are missing, and which territories can put policy into practice. Existing studies cover these pieces one at a time and rarely connect them.</p></div></div>
+<div class="obj">
+<div><h3>Measure</h3><p>Build a shared infrastructure of vocabularies, linked datasets and tested classifiers that covers technologies, firms, workers, energy, territories and policies.</p></div>
+<div><h3>Explain</h3><p>Test whether and how the circular economy supports strategic autonomy, innovation, decarbonisation and territorial cohesion.</p></div>
+<div><h3>Anticipate</h3><p>Move policy evaluation from looking back to looking ahead, with early warnings on bottlenecks, skill gaps and loss of public support.</p></div>
+</div>
+<div class="def"><h3>Circular innovation in critical raw materials</h3><p class="lead">A new concept the project makes measurable: the combined scientific, technological, organisational, procurement and policy effort to recover, recycle, replace or use critical raw materials more efficiently, and to repair and remanufacture the products that contain them.</p></div>
+</section>
+
+<style>.rq{margin-top:30px}.rq>li{display:grid;gap:6px 48px;padding:24px 0;border-top:1px solid var(--line)}@media(min-width:900px){.rq>li{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}.rq h3{font-size:22px}
+.hy{display:grid;gap:18px;margin-top:30px}@media(min-width:860px){.hy{grid-template-columns:repeat(3,minmax(0,1fr))}}.hy li{background:var(--bg);border-radius:14px;padding:24px}.hy h3{margin-bottom:8px}</style>
+<section class="band" style="padding-top:0">
+<h2>Four research questions</h2>
+<ol class="rq">
+<li><h3>Is circular knowledge connected or scattered?</h3><p>How knowledge about circular, digital and critical raw material technologies is produced and spreads, and whether it reaches products, sectors and regions or stays in niches for single materials.</p></li>
+<li><h3>Do firms do what they report?</h3><p>How firms turn circular and digital technologies into strategy, hiring, public contracts and organisational change, and whether what they declare matches their innovation and performance.</p></li>
+<li><h3>What holds the transition back?</h3><p>How value chains, trade dependence, electricity markets, transmission bottlenecks, storage, data centres and climate risk set the limits of what circularity can achieve.</p></li>
+<li><h3>Is policy reaching the right places?</h3><p>Whether public policy, procurement and cohesion funds match the firms and territories where opportunities and vulnerabilities arise, and how those policies are communicated and perceived.</p></li>
+</ol>
+</section>
+<section class="band lil">
+<div class="two"><h2>Three propositions we will put to the test</h2><p class="lead">The project does not assume that circularity works. Each proposition can fail against the data.</p></div>
+<ul class="hy">
+<li><h3>Innovation does not add up by itself</h3><p>Circular innovation can stay fragmented unless science, patents, products, firms and regions are connected through knowledge networks.</p></li>
+<li><h3>Disclosure needs deeds</h3><p>What a company says about circularity is credible only when it goes with patents, recruitment, public contracts, organisational change or results.</p></li>
+<li><h3>Capacity decides</h3><p>Large circular opportunities combined with low skills, weak procurement capacity or low legitimacy will produce bottlenecks.</p></li>
+</ul>
+</section>
+
+<style>table{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}th{text-align:left;font-weight:700;border-bottom:2px solid var(--ink);padding:10px 20px 10px 0}td{padding:14px 20px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:700}
+@media(max-width:700px){table{font-size:16px}thead{display:none}tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}td{display:block;border:0;padding:2px 0}td:first-child{font-size:19px}}
+.val{display:grid;gap:28px 48px;margin-top:30px}@media(min-width:760px){.val{grid-template-columns:repeat(2,minmax(0,1fr))}}.val h3{margin-bottom:6px}</style>
+<section class="band">
+<div class="two"><h2>From trace to indicator</h2><p class="lead">Every source records only part of the transition. Linked together, they show whether circularity is declared or actually embedded.</p></div>
+<table><thead><tr><th>Trace</th><th>What we draw on</th><th>What it tells us</th></tr></thead><tbody>
+<tr><td>Patents, science and funded projects</td><td>PATSTAT, OpenAlex, Scopus or Web of Science, CORDIS and national project databases</td><td>Where circular technologies for critical raw materials emerge, and how knowledge flows between them</td></tr>
+<tr><td>Company reports and accounts</td><td>Sustainability and non-financial disclosures of Italian and European listed firms; ORBIS and AIDA</td><td>How circular a firm says it is, set against what it does</td></tr>
+<tr><td>Online job adverts</td><td>Vacancy texts mapped to the ISCO and ESCO classifications; Labour Force Survey</td><td>Which circular, digital and hybrid skills are in demand, and where training falls short</td></tr>
+<tr><td>Trade flows</td><td>UN Comtrade and BACI trade data by product code; GTAP</td><td>Which material dependencies are most exposed to supply shocks</td></tr>
+<tr><td>Electricity markets</td><td>IPEx, GSE, ENTSO-E and IEA data</td><td>How resilient power prices are, and how much more critical raw material a renewable system needs</td></tr>
+<tr><td>Procurement and cohesion policy</td><td>ANAC tenders, OpenCoesione, the National Strategy for Inner Areas (SNAI)</td><td>Which territories can absorb funds, and where contracts stall or concentrate</td></tr>
+<tr><td>Policy, news and social media texts</td><td>Policy documents, media and social media</td><td>How circular policies are framed, supported or contested</td></tr>
+</tbody></table>
+</section>
+<section class="band lil">
+<div class="two"><h2>An indicator is only as good as its checks</h2><p class="lead">Language models and machine learning make large text collections readable. People decide whether the reading is right.</p></div>
+<div class="val">
+<div><h3>Human-coded benchmarks</h3><p>Text classifiers are tested against samples coded by hand by more than one person. The target F1 score is at least 0.75 where class balance allows, and precision and recall are reported.</p></div>
+<div><h3>Limits stated openly</h3><p>Each indicator will be published with its source, definition, algorithm, validation strategy, level of analysis, limitations and recommended use.</p></div>
+<div><h3>Uncertain links are flagged</h3><p>When patents, firms, adverts and tenders are linked, match rates and uncertainty are documented and sensitivity to thresholds is tested.</p></div>
+<div><h3>No profiling of individuals</h3><p>The project follows the GDPR, collects the minimum data needed and works with aggregate indicators, including for gender patterns in circular skills and training.</p></div>
+</div>
+</section>
+</div>
+
+<div class="view" id="v-workplan">
+<style>
+.g{margin-top:34px;font-size:15px}.gr>span{line-height:44px}.gr{display:grid;grid-template-columns:clamp(92px,24vw,270px) minmax(0,1fr);gap:0 16px;align-items:start}
+.gr>button{border:0;background:none;text-align:left;padding:0;min-height:44px;font-weight:650;line-height:1.2;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.gr>button:hover{text-decoration-color:currentColor}
+.tr{position:relative;height:64px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 16.6667%);border-right:1px solid var(--line)}
+.bar{position:absolute;top:10px;height:24px;border-radius:6px;background:var(--co)}
+.dl{position:absolute;top:15px;width:14px;height:14px;margin-left:-15px;border-radius:50%;background:var(--cu)}
+.dl i{position:absolute;top:21px;right:-4px;white-space:nowrap;font-style:normal;font-size:13px;line-height:1.1;color:var(--ink)}
+.ms{position:absolute;top:14px;width:15px;height:15px;margin-left:-15px;transform:rotate(45deg);background:var(--ink)}
+.ax{position:relative;height:28px;color:var(--mut);font-size:14px}.ax span{position:absolute;white-space:nowrap;transform:translateX(-100%)}
+@media(max-width:600px){.cal span:nth-child(odd){display:none}}@media(max-width:760px){.dl i{display:none}.tr{height:52px}.gr>button{font-size:14px}.dl{width:9px;height:9px;top:17.5px;margin-left:-10px}.ms{width:10px;height:10px;margin-left:-10px;top:17px}}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:14px;font-size:15px;color:var(--mut)}.key i{display:inline-block;width:13px;height:13px;margin-right:8px;vertical-align:-1px;background:var(--cu);border-radius:50%}.key i+i,.key .d{background:var(--ink);border-radius:0;transform:rotate(45deg) scale(.85)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) 32px;gap:4px 16px;padding:20px 0;align-items:center}summary::-webkit-details-marker{display:none}
+summary h3{font-size:clamp(19px,2vw,24px)}summary p{grid-column:1;color:var(--mut);font-size:15.5px}
+summary::after{content:"";grid-area:1/2/3/3;width:14px;height:14px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg);justify-self:center;transition:transform .2s}details[open] summary::after{transform:rotate(-135deg)}
+.wp{padding:0 0 30px;display:grid;gap:24px 56px}@media(min-width:860px){.wp{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}.wp h4{margin:0 0 8px;font-size:16px}.wp li{padding:9px 0;border-top:1px solid var(--line);display:flex;gap:16px;justify-content:space-between;font-size:16px;line-height:1.4}.wp li span:last-child{flex:none;color:var(--mut)}.wp>p{grid-column:1/-1;max-width:70ch}
+</style>
+<section class="band cob top"><h1>Thirty-six months, six work packages</h1><p class="lead">The first package sets the common rules. Four study innovation, firms, material and energy systems, and territories. The last brings the results together for people who need to use them.</p></section>
+<section class="band">
+<h2>The calendar</h2>
+<div class="g" id="gantt"></div>
+<p class="key"><span><i></i>Deliverable</span><span><i class="d"></i>Project milestone</span><span id="unitkey">Numbers are project months</span></p>
+</section>
+<section class="band" style="padding-top:0"><h2 style="margin-bottom:26px">Inside each work package</h2><div id="wps"></div></section>
+<section class="band lil"><div class="two"><h2>Milestones</h2><ol id="msl" class="wp" style="display:block;padding:0"></ol></div></section>
+<section class="band"><div class="two"><h2>How the project is run</h2><div class="prose"><p>A Steering Committee chaired by the coordinator, with the work package leaders and the co-coordinator, meets every two months. Monthly scientific and technical meetings keep methods and data standards aligned.</p><p>Every deliverable is reviewed by at least one unit that does not lead the work package. The external Advisory Board gives feedback in months 12, 24 and 32.</p><p>No work package depends on a single source or method. If data access, classifier performance or matching falls short, the project switches to alternatives agreed in advance and reports the limitation.</p></div></div></section>
+</div>
+
+<div class="view" id="v-team">
+<style>
+.cons{display:grid;gap:30px 64px;align-items:start}@media(min-width:960px){.cons{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.map{position:sticky;top:90px}}
+.map svg{display:block;width:100%;max-width:520px;margin:auto;height:auto}.map text{font:700 19px Mona,sans-serif;fill:var(--ink)}
+.un{padding:26px 0;border-top:1px solid var(--line)}.un:first-child{border-top:2px solid var(--ink)}.un h3{font-size:23px}.un h3+p{margin:4px 0 14px}
+.un ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px 24px}.un li{line-height:1.3}.un li span{display:block;color:var(--mut);font-size:15px}.un .role{color:var(--mut);font-weight:600}
+.ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 40px;margin-top:30px}.ab b{display:block;font-size:19px}
+</style>
+<section class="band cob top"><h1>Six universities, from Turin to Naples</h1><p class="lead">The units combine environmental and innovation economics, energy economics, labour economics, regional science, computational social science and policy evaluation.</p></section>
+<section class="band"><div class="cons">
+<figure class="map"><svg viewBox="-6 -6 490 560" role="img" aria-label="Map of Italy with the six research units: Turin, Milan, Ferrara, Rome, Campobasso and Naples"><path d="M23.1 68.7L24.3 69.8L27.1 71.0L34.5 69.4L39.0 67.8L42.4 66.1L44.4 66.4L51.6 68.9L54.0 67.6L59.2 64.2L60.0 62.4L64.0 57.0L64.2 55.7L62.4 52.2L63.0 51.5L68.1 47.9L70.6 44.8L73.3 42.7L75.1 42.7L75.7 43.4L75.9 44.9L75.7 50.9L76.5 52.7L80.5 57.0L83.3 59.5L89.9 61.1L90.1 62.0L88.4 65.2L92.4 69.1L93.1 71.9L94.9 73.5L97.5 72.7L98.3 71.2L97.3 68.6L96.5 65.8L96.7 64.2L97.5 62.4L99.2 59.9L104.2 54.0L105.9 50.7L106.3 45.4L106.3 41.2L107.9 40.2L111.4 41.0L112.5 40.9L113.0 43.5L114.5 47.6L116.2 49.7L118.1 50.2L120.4 50.2L125.8 47.7L129.5 46.6L131.5 46.9L132.7 48.6L135.3 53.1L136.8 53.6L138.5 53.0L139.2 52.4L138.5 50.6L137.9 46.9L136.8 43.9L135.5 42.6L135.2 40.8L136.0 37.7L136.9 35.0L138.8 34.3L141.1 34.0L143.9 36.7L147.2 37.7L149.8 37.5L150.2 35.9L150.1 34.0L148.6 31.8L148.8 28.2L150.6 21.7L151.5 22.2L155.3 22.3L159.4 22.7L162.0 25.4L164.5 26.2L168.2 26.5L170.7 26.1L171.9 25.2L173.3 22.1L175.9 18.2L180.0 16.2L187.0 15.8L190.6 15.1L194.2 15.2L196.9 15.8L199.7 15.7L206.9 13.0L214.4 10.9L215.5 11.2L215.6 12.0L214.3 13.6L212.9 15.7L213.9 18.2L218.0 23.2L220.3 27.0L222.6 29.9L225.9 31.3L230.3 32.3L234.1 32.6L238.1 33.7L251.4 36.4L258.3 37.1L263.5 37.2L271.2 39.0L270.4 41.8L269.0 42.5L266.2 44.3L263.0 46.5L260.1 49.1L259.3 51.9L260.1 53.7L260.9 54.3L262.0 53.8L263.5 54.2L265.5 55.1L268.7 56.2L268.8 57.1L268.2 58.3L265.6 60.5L263.4 63.0L263.1 64.5L263.4 65.6L264.2 66.3L267.5 66.0L268.0 66.9L266.4 73.3L267.0 74.4L269.9 75.4L272.0 76.9L276.1 81.0L277.8 84.3L276.6 85.3L274.1 85.9L272.0 85.6L274.3 83.6L268.6 76.5L266.0 76.5L262.6 79.5L252.9 76.4L251.0 77.7L249.7 80.1L246.4 83.2L241.7 84.5L236.3 87.8L230.8 90.1L226.6 91.9L224.2 91.6L228.0 87.8L226.3 87.7L221.2 90.4L218.3 92.7L217.3 96.5L216.4 103.0L218.7 104.6L222.7 113.0L227.5 116.6L226.6 120.1L225.4 122.7L222.4 125.1L219.9 123.4L218.4 123.4L217.3 128.9L219.5 143.5L222.8 153.8L226.2 158.2L233.8 165.3L241.8 168.9L256.3 180.7L264.2 184.4L266.2 186.5L271.0 195.5L275.1 206.0L279.5 222.4L282.7 230.6L289.2 239.7L302.5 252.8L314.6 262.4L325.8 268.3L334.7 269.4L355.4 268.1L359.0 268.6L362.9 270.2L363.7 274.3L362.3 277.1L357.9 279.9L353.5 283.9L353.0 289.4L357.1 293.2L377.2 303.4L397.7 311.9L404.1 316.2L411.4 323.0L429.4 332.3L432.3 336.8L443.3 346.4L448.1 354.0L449.0 359.8L446.7 365.6L445.7 369.8L443.8 373.9L439.1 372.4L433.9 368.1L426.0 351.0L411.6 349.3L408.6 348.0L403.4 345.0L403.1 343.1L401.8 340.7L400.6 339.8L395.0 339.3L391.2 342.1L386.7 348.7L381.6 358.1L376.4 372.0L376.1 377.6L378.9 383.1L387.4 386.1L393.8 391.0L398.1 396.0L398.5 408.1L400.3 415.1L397.5 419.0L392.0 418.0L384.8 420.6L379.6 425.0L377.5 429.2L378.0 440.3L376.9 444.5L367.2 452.5L362.1 460.7L360.7 464.0L358.9 468.0L346.4 468.0L343.6 463.3L343.5 456.2L345.6 451.9L350.2 449.8L353.1 440.8L352.2 434.3L354.0 431.4L355.7 429.4L359.1 428.2L364.1 427.1L364.5 418.0L360.7 413.8L359.4 408.1L357.5 397.3L351.2 383.7L347.9 371.5L345.4 365.5L341.3 362.3L334.1 362.4L330.5 361.5L317.7 353.0L316.9 351.7L316.9 349.6L319.0 346.1L317.7 341.6L316.1 337.2L313.6 333.5L310.8 331.6L305.1 332.8L303.1 333.7L299.5 333.3L296.7 335.0L295.1 335.1L299.5 328.5L298.3 327.1L293.9 324.4L287.8 323.9L286.2 323.6L285.2 325.3L284.1 324.4L284.2 321.5L277.1 308.5L272.4 303.2L270.2 302.2L265.9 303.4L258.7 301.0L254.4 300.5L252.1 301.1L248.5 302.8L246.8 301.7L246.1 300.0L239.7 294.5L231.5 291.5L215.7 274.4L210.9 268.0L200.9 260.9L194.6 250.6L189.4 246.9L181.9 243.8L180.1 244.2L177.9 245.3L176.1 245.5L174.8 244.2L176.1 242.8L177.7 242.2L177.2 238.3L168.6 228.0L163.6 224.8L162.2 222.7L161.2 220.0L160.1 218.2L157.7 217.1L155.7 217.4L152.9 216.7L153.0 211.7L153.5 208.0L153.1 204.8L150.5 196.4L145.6 189.3L143.0 172.4L140.7 167.6L135.5 164.0L123.7 160.0L107.4 149.0L103.9 148.9L94.0 144.6L87.9 143.9L80.0 147.7L70.3 158.2L62.4 169.0L59.6 171.2L49.6 174.9L40.6 176.6L40.5 173.9L40.2 171.8L41.7 169.4L44.2 166.8L46.5 163.3L47.5 160.9L47.1 159.2L46.0 156.8L44.5 156.6L36.1 158.6L34.1 158.1L27.8 154.9L21.1 151.0L18.6 148.2L17.6 145.4L18.3 143.6L17.8 141.8L16.4 139.5L17.6 136.8L19.8 133.4L20.8 131.2L22.6 130.6L23.4 129.2L22.0 123.6L21.2 122.7L20.0 122.1L18.2 122.0L14.9 120.8L12.5 118.9L12.0 116.3L10.8 113.9L8.7 111.5L8.5 109.1L10.8 107.8L14.1 107.7L16.4 108.3L21.6 104.3L23.5 103.9L25.2 103.0L26.6 97.6L27.8 95.9L28.1 95.0L27.0 93.8L22.8 89.9L20.8 85.9L17.9 81.5L15.1 79.5L14.5 78.0L14.4 76.0L15.1 74.3L20.0 71.6L23.1 68.7ZM224.4 270.0L224.4 269.7L224.0 269.7L224.0 270.0L224.0 270.1L224.4 270.0ZM226.2 170.0L227.2 167.4L226.8 165.5L224.4 165.9L222.8 168.2L223.9 170.3L226.2 170.0ZM148.4 222.1L149.7 224.0L149.8 225.2L149.0 226.5L149.4 229.3L146.2 226.9L141.5 228.1L138.7 227.9L137.9 225.8L138.5 224.5L143.0 224.2L144.4 223.6L147.1 223.9L148.4 222.1ZM340.9 454.0L338.4 459.7L337.2 461.9L328.2 475.8L327.3 479.0L326.6 482.4L325.7 485.5L324.5 488.4L323.3 492.1L323.4 496.2L323.9 498.2L325.0 499.6L326.8 500.8L328.1 502.8L326.0 504.6L328.4 508.1L330.2 510.1L330.5 512.2L330.5 514.3L326.5 518.3L324.9 520.4L323.8 523.1L323.4 525.8L323.8 528.2L323.7 530.6L319.7 530.3L315.4 528.8L311.2 529.5L305.2 526.6L303.1 526.2L301.1 525.1L296.0 516.4L292.0 512.7L287.7 509.8L283.3 509.6L278.9 510.0L275.0 508.2L267.1 502.3L258.7 497.5L255.1 494.5L253.5 492.4L251.6 491.0L246.8 489.7L242.4 486.4L240.5 486.3L236.2 486.6L234.1 486.4L231.9 485.3L227.6 481.5L225.0 476.3L224.3 474.0L226.2 468.0L228.4 462.4L230.4 460.7L232.7 459.6L234.2 457.9L235.4 455.9L239.7 461.8L241.7 463.3L243.6 462.9L247.0 460.8L247.3 458.5L251.2 455.5L256.0 455.5L258.3 456.0L259.5 458.7L261.3 459.4L263.5 459.9L270.6 465.0L272.6 465.8L274.6 466.0L280.1 463.8L284.2 463.0L293.0 464.1L297.9 462.8L301.2 462.7L306.0 460.7L309.8 457.4L311.8 456.7L313.8 456.4L318.9 456.6L323.9 457.4L326.1 456.6L327.8 454.4L330.0 453.5L332.2 454.1L338.1 450.4L340.7 450.2L343.1 451.6L340.9 454.0ZM120.1 320.9L122.0 324.1L126.1 337.2L126.5 340.0L125.7 343.0L124.6 345.0L120.5 351.6L121.2 357.0L122.6 360.4L122.9 364.1L122.1 368.8L119.6 397.3L118.3 402.3L117.5 406.7L114.7 408.1L111.0 406.6L106.4 404.2L104.3 404.3L102.2 405.2L100.4 404.4L98.7 403.0L97.5 412.8L95.3 416.8L92.3 419.3L89.2 419.5L86.1 418.6L83.6 418.6L81.6 416.8L80.0 413.5L77.6 409.4L75.0 404.7L74.7 400.4L74.3 391.0L75.0 388.9L76.1 386.9L76.6 382.6L76.2 378.9L77.0 377.6L78.5 378.9L79.6 378.5L79.4 376.6L79.8 373.1L77.8 370.1L74.6 369.2L74.3 366.1L74.6 363.1L76.3 361.1L76.9 358.5L77.0 350.3L74.6 347.4L73.8 342.9L72.6 340.0L70.5 337.1L68.1 334.7L66.4 332.5L66.2 326.5L67.0 321.4L67.8 319.3L68.6 319.6L71.0 322.1L73.0 322.6L76.9 323.3L80.8 322.5L85.4 320.2L90.0 317.5L96.5 309.5L100.6 307.9L102.7 305.7L103.4 302.9L105.1 302.2L107.1 304.9L109.7 305.2L113.5 307.5L115.1 309.7L116.6 312.3L117.9 313.4L119.4 314.1L119.7 314.7L118.5 315.4L117.1 318.4L117.9 319.3L120.1 320.9Z" fill="var(--lilac)" stroke="var(--link)" stroke-width="1.2" stroke-linejoin="round"/><g id="pins"></g></svg></figure>
+<div id="units"></div>
+</div></section>
+<section class="band lil"><div class="two"><h2>External Advisory Board</h2><p class="lead">Six experts from statistics, research, finance and public administration comment on results at key milestones.</p></div><div class="ab" id="board"></div></section>
+<section class="band"><div class="two"><h2>Nine research positions planned</h2><div><p class="lead">The units expect to recruit nine researchers over the project, for 186 person-months in total. Calls will be published by each university and announced here.</p><table id="jobs" style="max-width:560px"><thead><tr><th>Unit</th><th>Contracts</th><th>Months in total</th></tr></thead><tbody></tbody></table></div></div></section>
+</div>
+
+<div class="view" id="v-outputs">
+<style>
+.ch{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.ch button{min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--line);background:none;font-weight:600;font-size:15.5px}.ch button[aria-pressed=true]{background:var(--co);border-color:var(--co);color:#fff}
+#dt td:nth-child(3),#dt th:nth-child(3){white-space:nowrap}#dt td:last-child,#dt th:last-child{text-align:right;padding-right:0;white-space:nowrap}@media(max-width:700px){#dt td:last-child{text-align:left}#dt td:nth-child(n+2){color:var(--mut);display:inline;font-size:15px}#dt td:nth-child(n+3)::before{content:", "}}
+.pub{margin-top:28px}.pub li{padding:16px 0;border-top:1px solid var(--line);display:grid;gap:4px 40px}@media(min-width:860px){.pub li{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}.pub a{font-weight:650;line-height:1.35}
+</style>
+<section class="band cob top"><h1>Everything we plan to release</h1><p class="lead">Twenty-seven deliverables over three years. None is out yet. As each one is completed, its status here will change and a link will appear.</p></section>
+<section class="band"><h2>Deliverables</h2><div class="ch" id="ch" role="group" aria-label="Filter deliverables by type"></div><table id="dt"><thead><tr><th>Deliverable</th><th>Work package</th><th>Due</th><th>Status</th></tr></thead><tbody></tbody></table></section>
+<section class="band lil"><div class="two"><h2>Open science</h2><div class="prose"><p>Peer-reviewed articles will be deposited in open-access repositories. Data, metadata, codebooks, classifiers and validation protocols will follow the FAIR principles: findable, accessible, interoperable and reusable.</p><p>Some sources, such as commercial company and patent databases, cannot be redistributed. For those, the project will publish metadata, classification rules and protocols, so that others with access can reproduce the work. Where licences and privacy rules allow, materials will be released through Zenodo.</p></div></div></section>
+<section class="band"><div class="two"><h2>Research we build on</h2><p class="lead">Earlier work by the principal investigators, published before CIRCE-DATA began.</p></div><ul class="pub" id="pub"></ul></section>
+</div>
+
+<div class="view" id="v-news">
+<style>
+.nw{border-top:2px solid var(--ink);padding:22px 0;display:grid;gap:6px 48px}@media(min-width:860px){.nw{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}.nw h3{font-size:24px}
+.au{margin-top:28px}.au li{display:grid;gap:4px 48px;padding:20px 0;border-top:1px solid var(--line)}@media(min-width:860px){.au li{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}.au h3{font-size:21px}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 40px;margin-top:32px}.ct h3{margin-bottom:2px}.ct a{overflow-wrap:anywhere}
+</style>
+<section class="band cob top"><h1>News and contact</h1><p class="lead">The project works with the people who will use its results. Here is what is coming, who it is for and whom to write to.</p></section>
+<section class="band"><h2 style="margin-bottom:26px">Latest</h2><div id="news"></div></section>
+<section class="band" style="padding-top:0"><h2>Coming up</h2><ul class="au" id="ev"></ul></section>
+<section class="band lil"><div class="two"><h2>What is in it for you</h2><p class="lead">Findings will be written up in plain language as well as in scientific papers.</p></div>
+<ul class="au">
+<li><h3>Policymakers and public administrations</h3><p>Dashboards, policy briefs, regional profiles and roadmaps for European, national and regional policy, including Missions 2, 4 and 5 of Italy’s recovery plan (PNRR) and cohesion policy after 2028.</p></li>
+<li><h3>Firms and industry associations</h3><p>Evidence on how circular strategies relate to innovation, performance, recruitment, procurement and exposure to material shortages.</p></li>
+<li><h3>Workers, unions and training institutions</h3><p>Evidence on demand for circular skills, job quality, gender patterns in occupations and training, and reskilling needs.</p></li>
+<li><h3>Researchers and statistical offices</h3><p>Datasets where licences allow, metadata, codebooks, classifiers and replication protocols, with data clinics on how to use them.</p></li>
+<li><h3>Civil society, media and local communities</h3><p>Clear evidence on where circularity is substantive and where it risks remaining talk.</p></li>
+</ul></section>
+<section class="band"><h2>Contact</h2><p class="lead" style="margin-top:14px">For general enquiries, write to the coordinator. For a specific topic or area, write to the unit lead.</p><div class="ct" id="ct"></div></section>
+</div>
+</main>
+
+<style>footer{background:light-dark(#10153f,#070a22);color:#fff;font-size:15.5px}footer a{color:#fff}.ft{display:grid;gap:28px 56px}@media(min-width:860px){.ft{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr)}}.ft li{padding:3px 0}</style>
+<footer class="band"><div class="ft">
+<div><p style="font-weight:800;font-stretch:118%;font-size:22px;margin-bottom:10px">CIRCE-DATA</p><p>Funded by the Italian Ministry of University and Research (MUR), PRIN 2026 call, project <span id="code">2026PKE93N</span>.</p><p style="margin-top:10px">These pages load no trackers and no third-party content.</p></div>
+<ul id="fu"></ul>
+<ul><li><a href="#research">Research</a></li><li><a href="#workplan">Work plan</a></li><li><a href="#team">Team</a></li><li><a href="#outputs">Outputs</a></li><li><a href="#news">News and contact</a></li></ul>
+</div></footer>
+
+<script>
+{
+/* ───── EDIT HERE ─────
+   START  first day of the project, e.g. '2027-03-01'. Every "month N" on the site then becomes a calendar date.
+   CUP    project CUP code; shown in the footer and funding box once filled in.
+   DONE   released deliverables, e.g. {'D1.2':'https://zenodo.org/...'}
+   NEWS   newest first: {t:title, d:date text or '', p:paragraph} */
+const START='', CUP='', DONE={};
+const NEWS=[{t:'CIRCE-DATA is funded',d:'',p:'The Ministry of University and Research has awarded CIRCE-DATA a grant under the PRIN 2026 call. Six university units will work together for 36 months on how the circular economy transition can be measured, monitored and governed.'}];
+
+const $=i=>document.getElementById(i);
+const cal=m=>{const [y,mo]=START.split('-').map(Number);return new Date(y,mo-1+m-1,1).toLocaleDateString('en-GB',{month:'short',year:'numeric'})};
+const M=m=>START?cal(m):'Month '+m, R=(a,b)=>START?cal(a)+' to '+cal(b):'Months '+a+' to '+b;
+
+/* Loop illustrations: 100×100, light from upper left */
+const bg='<circle cx="50" cy="50" r="50" fill="#cdbdf2"/><path d="M0 62h100v38H0z" fill="#b39fe3"/>';
+const T=[
+['Trade flows','Which supply links could break?','Trade data by product code reveal where Europe depends on others for critical raw materials.',
+ '<circle cx="50" cy="50" r="50" fill="#cdbdf2"/><path d="M0 66h100v34H0z" fill="#2335bd"/><path d="M12 56h78l-10 19H22z" fill="#10153f"/><path d="M12 56h78l-2 4H14z" fill="#ff8a4c"/><path d="M27 44h14v12H27zM57 32h14v12H57z" fill="#ff8a4c"/><path d="M42 44h14v12H42zM27 32h14v11H27z" fill="#fff"/><path d="M57 44h14v12H57zM42 32h14v11H42z" fill="#3b4fe0"/><path d="M74 36h11v20H74z" fill="#fff"/><path d="M76 40h7v4h-7z" fill="#10153f"/><path d="M4 76q8-5 16 0t16 0 16 0 16 0 16 0 16 0" fill="none" stroke="#aeb8ff" stroke-width="2.5"/>'],
+['Patents','Where is circular knowledge growing?','Patents, papers and funded projects trace new ways to recover, replace and reuse materials.',
+ bg+'<path d="M26 20h40l12 12v52H26z" fill="#fff"/><path d="M66 20l12 12H66z" fill="#8f7ad0"/><path d="M40 38h22v32H40z" fill="#2335bd"/><path d="M47 33h8v5h-8z" fill="#10153f"/><path d="M40 52h22v18H40z" fill="#ff8a4c"/><path d="M40 38h5v32h-5z" fill="#fff" opacity=".28"/><path d="M62 45h9M62 61h9M32 54h8" stroke="#10153f" stroke-width="1.8"/><path d="M33 76h38" stroke="#b39fe3" stroke-width="3"/>'],
+['Company reports','Do firms do what they declare?','Disclosures are read against patents, hiring and public contracts to tell strategy from rhetoric.',
+ bg+'<path d="M16 76V48l16-11v11l16-11v11l16-11v39z" fill="#3b4fe0"/><path d="M64 37h22v39H64z" fill="#17237f"/><path d="M69 16h8l2 21H67z" fill="#ff8a4c"/><path d="M69 16h3l-1 21h-4z" fill="#ffc3a1"/><path d="M22 56h9v8h-9zM37 56h9v8h-9zM52 56h9v8h-9z" fill="#fff"/><path d="M70 60h10v16H70z" fill="#cdbdf2"/><path d="M12 76h78v4H12z" fill="#10153f"/>'],
+['Electricity','Can the grid carry the transition?','Power prices show how resilient the system is, and how much more material renewables will need.',
+ bg+'<path d="M0 72q26-16 52-5t48-3v36H0z" fill="#17237f"/><path d="M47 40h6l3 44H44z" fill="#fff"/><path d="M50 40h3l3 44h-6z" fill="#dcd3f5"/><g fill="#fff"><path d="M50 40q-5-14 0-30 6 14 3 29z"/><path d="M50 40q-5-14 0-30 6 14 3 29z" transform="rotate(120 50 40)"/><path d="M50 40q-5-14 0-30 6 14 3 29z" transform="rotate(240 50 40)"/></g><circle cx="50" cy="40" r="5" fill="#ff8a4c"/>'],
+['Job adverts','Which skills are missing?','Vacancies reveal demand for circular and digital skills, compared with what training provides.',
+ bg+'<path d="M38 34v-8q0-5 5-5h14q5 0 5 5v8" fill="none" stroke="#10153f" stroke-width="5"/><path d="M18 36h64v40H18z" fill="#ff8a4c"/><path d="M18 36h64v5H18z" fill="#ffc3a1"/><path d="M18 54h64v22H18z" fill="#d9662b"/><path d="M44 49h12v11H44z" fill="#fff"/><path d="M27 66l14-28" stroke="#fff" stroke-width="0"/><path d="M12 76h76v4H12z" fill="#10153f"/><path d="M26 30l4-13 4 1-3 13z" fill="#fff"/><path d="M69 31V18h6v13z" fill="#3b4fe0"/>'],
+['Public tenders','Which places can put policy to work?','Tenders and cohesion projects show where funds are absorbed and where they stall.',
+ bg+'<path d="M50 18l34 20H16z" fill="#fff"/><path d="M50 18l34 20H50z" fill="#dcd3f5"/><path d="M18 38h64v6H18z" fill="#3b4fe0"/><g fill="#fff"><path d="M23 44h9v28h-9zM39 44h9v28h-9zM54 44h9v28h-9zM69 44h9v28h-9z"/></g><g fill="#8f7ad0"><path d="M29 44h3v28h-3zM45 44h3v28h-3zM60 44h3v28h-3zM75 44h3v28h-3z"/></g><path d="M18 72h64v5H18z" fill="#17237f"/><path d="M12 77h76v5H12z" fill="#10153f"/><circle cx="50" cy="31" r="4" fill="#ff8a4c"/>']];
+$('loop').insertAdjacentHTML('beforeend',T.map((t,i)=>{const a=(i*60-90)*Math.PI/180;return `<button class="ob" id="t${i}" aria-pressed="false" style="left:${50+34.7*Math.cos(a)}%;top:${49+34*Math.sin(a)}%"><svg viewBox="0 0 100 100" aria-hidden="true"><clipPath id="c${i}"><circle cx="50" cy="50" r="50"/></clipPath><g clip-path="url(#c${i})">${t[3]}</g></svg><span>${t[0]}</span></button>`}).join(''));
+const pick=i=>{T.forEach((_,j)=>$('t'+j).setAttribute('aria-pressed',j===i));$('mid').innerHTML=`<b>${T[i][1]}</b><span>${T[i][2]}</span>`;$('say').innerHTML=`<b>${T[i][1]}</b>${T[i][2]}`};
+T.forEach((_,i)=>$('t'+i).addEventListener('click',()=>pick(i)));pick(0);
+
+$('qs').innerHTML=[
+['Where is circular innovation emerging?','Patents, publications and projects on circular technologies for critical raw materials',12,2],
+['Which firms have credible circular strategies?','A circularity index read from company reports, checked against behaviour',14,3],
+['Which materials and infrastructures make us vulnerable?','Maps of value chains and trade dependence',14,4],
+['Which skills are missing?','A classifier of circular jobs and a vocabulary of skills',16,3],
+['Which procurement markets are concentrated?','Networks of contractors in green, circular and digital tenders',20,5],
+['Which territories can absorb funds?','Indicators of absorption capacity and implementation risk',24,5],
+['Where does policy lack public support?','Indicators of how circular policies are perceived',30,5]
+].map(q=>`<a href="#wp${q[3]}"><strong>${q[0]}</strong><span class="m">${q[1]}</span><em>${M(q[2])}</em></a>`).join('');
+
+/* Work packages: short name, title, leader, months, summary, tasks [text, from, to] */
+const W=[
+['Foundations','Framework, vocabularies, data architecture and governance','Led by Ferrara, with all units',1,36,'Defines what counts as circular, sets the rules for data and validation, and runs the project.',[['Governance, risk register and quality procedures',1,36],['Common framework and shared vocabularies',1,6],['Data inventory, licences, GDPR checks and data management plan',1,6],['Metadata standards, validation protocols and safeguards against algorithmic bias',4,9],['Harmonised data architecture and open-science documentation, updated in the final year',6,12]]],
+['Circular innovation','Circular innovation, critical raw materials and strategic technologies','Co-led by Turin and Milano-Bicocca, with Ferrara and Roma Tre',4,30,'Asks whether circular innovation is becoming one connected field of knowledge or remains split by material.',[['Build and validate collections of circular patents, publications and projects',4,12],['Link patents to firms, products, sectors, regions and materials',8,18],['Map citations, co-invention, co-authorship and links between science and technology',10,22],['Estimate market penetration and the exposure of sectors and regions',14,24],['Analyse regulation, public funding and policy narratives as drivers of innovation',18,30]]],
+['Firms and skills','Firms, disclosures, labour markets, skills and organisational change','Led by Ferrara, with Turin as technical lead on disclosure and vacancy data',4,30,'Compares what companies report with what they do, and maps the skills that circular jobs require.',[['Collect company disclosures and train a circularity classifier',4,12],['Build a corporate circularity index and check it against hand-coded samples',10,16],['Link disclosures to patents, recruitment, procurement and performance',12,22],['Collect online vacancies and extract occupations, tasks and skills',4,16],['Compare skill demand with labour force and training data, including gender patterns',14,24],['Estimate firm-level models and skill mismatches',18,30]]],
+['Materials and energy','Critical raw material value chains, energy systems, digital infrastructure and climate risk','Led by Roma Tre, with Naples Parthenope leading on electricity markets',4,32,'Identifies the conditions under which circularity can reduce material dependence, and the system limits it runs into.',[['Map critical raw material value chains and strategic technologies',4,12],['Analyse trade networks and exposure to supply shocks',8,18],['Run economy-wide scenarios on net zero, export restrictions, diversification and circular strategies',10,26],['Estimate the effect of renewables on power prices and the resilience of electricity markets',8,24],['Translate grid, storage and digital expansion into material demand and risk',18,30],['Study how utilities report on supply risk',18,32]]],
+['Territories and policy','Territorial dynamics, policy intelligence and adaptive governance','Led by Molise, with Turin, Ferrara, Roma Tre and Milano-Bicocca',4,34,'Looks for early signs that a policy will stall, before the problem becomes irreversible.',[['Integrate cohesion policy, procurement, firm and territorial data',4,14],['Classify green, circular and digital tenders and analyse contractor networks and delays',8,20],['Predict absorption capacity, implementation risk and policy mismatch',12,24],['Measure how policies are discussed and perceived in media, social media and policy texts',12,26],['Analyse the alignment of firms and policy, and effects across territories',20,34]]],
+['Integration and use','Integration, scenarios, dashboards, roadmaps and dissemination','Led by Ferrara and co-led by Roma Tre, with all units',18,36,'Turns the results of the other packages into dashboards, roadmaps and an open toolkit.',[['Set integration rules and a common dashboard architecture',18,22],['Integrate indicators on technology, firms, skills, materials, energy and territories',22,30],['Prepare synthesis papers and methodological toolkits',24,36],['Develop European, national and regional policy roadmaps',28,36],['Organise workshops, policy dialogues, webinars and final dissemination',24,36]]]];
+const K=['All','Data and documentation','Indicators and maps','Reports and papers','Tools and roadmaps','Protocols'];
+const D=[['1.1','Governance and risk-management protocol',3,5],['1.2','Master vocabularies and validation protocol',6,1],['1.3','Plan for data management, ethics, GDPR, environmental safeguards and metadata',6,5],['1.4','Harmonised data architecture and interoperability rules',9,5],['1.5','Final documentation of datasets, classifiers and reproducibility procedures',36,1],
+['2.1','Validated dataset of circular patents, publications and projects on critical raw materials',12,1],['2.2','Report on linkage and exposure indicators',18,3],['2.3','Report on knowledge networks and material profiles',24,3],['2.4','Scientific papers on policy and narrative drivers',30,3],
+['3.1','Disclosure collection and corporate circularity index',14,2],['3.2','Classifier of circular job adverts and skills vocabulary',16,2],['3.3','Linked dataset of firms, patents, disclosures, vacancies and procurement',22,1],['3.4','Report on firms, skills, inclusion and mismatch',30,3],
+['4.1','Maps of critical raw material value chains and trade vulnerability',14,2],['4.2','Report on electricity market resilience and material demand',24,3],['4.3','Report on economy-wide scenarios and distributional effects',28,3],['4.4','Report on digital infrastructure and utility disclosure risks',32,3],
+['5.1','Database of cohesion policy, procurement and territorial data',16,1],['5.2','Report on procurement and contractor networks',20,3],['5.3','Indicators of absorption capacity and implementation risk',24,2],['5.4','Indicators of perceived policy and of alignment between firms and policy',30,2],['5.5','Territorial dashboard and early-warning tools',34,4],
+['6.1','Integration protocol and dashboard architecture',22,5],['6.2','Integrated dashboard prototype and stakeholder feedback report',30,4],['6.3','Cross-package synthesis and scenario report',32,3],['6.4','Policy roadmaps and dissemination report',36,4],['6.5','Final open-science toolkit and limitations report',36,1]];
+const S=[[3,'Framework, governance and data inventory'],[6,'Shared vocabularies, data management plan and validation protocols'],[9,'Harmonised data architecture'],[12,'First indicator prototypes'],[18,'Integration review across work packages'],[24,'Thematic indicators and models'],[30,'Dashboard prototypes and scenario synthesis'],[36,'Final integrated outputs and dissemination']];
+const pc=m=>m/36*100;
+const own=i=>D.filter(d=>+d[0][0]===i+1);
+$('gantt').innerHTML=`<div class="gr"><span></span><div class="ax${START?" cal":""}">${[6,12,18,24,30,36].map(m=>`<span style="left:${pc(m)}%">${START?cal(m).replace(/ 20/,' ’'):m}</span>`).join('')}</div></div>`+
+W.map((w,i)=>{const g={};own(i).forEach(d=>(g[d[2]]??=[]).push(d));return `<div class="gr"><button id="g${i+1}" data-wp="${i+1}">${w[0]}</button><div class="tr"><div class="bar" style="left:${pc(w[3]-1)}%;width:${pc(w[4]-w[3]+1)}%"></div>${Object.entries(g).map(([m,l])=>`<span class="dl" style="left:${pc(m)}%" title="${l.map(d=>'D'+d[0]+' '+d[1]).join('; ')}"><i>${l.map((d,n)=>n?d[0]:'D'+d[0]).join('/')}</i></span>`).join('')}</div></div>`}).join('')+
+`<div class="gr"><span style="font-weight:650">Milestones</span><div class="tr">${S.map((s,i)=>`<span class="ms" style="left:${pc(s[0])}%" title="Milestone ${i+1}: ${s[1]}"></span>`).join('')}</div></div>`;
+if(START)$('unitkey').remove();
+$('wps').innerHTML=W.map((w,i)=>`<details id="d${i+1}"><summary><h3>WP${i+1}: ${w[0]}</h3><p>${w[2]}. ${R(w[3],w[4])}</p></summary><div class="wp"><p><b>${w[1]}.</b> ${w[5]}</p><div><h4>Tasks</h4><ul>${w[6].map(t=>`<li><span>${t[0]}</span><span>${START?cal(t[1])+' – '+cal(t[2]):t[1]+'–'+t[2]}</span></li>`).join('')}</ul></div><div><h4>Deliverables</h4><ul>${own(i).map(d=>`<li><span>D${d[0]} ${d[1]}</span><span>${START?cal(d[2]):d[2]}</span></li>`).join('')}</ul></div></div></details>`).join('');
+$('msl').innerHTML=S.map(s=>`<li><span>${s[1]}</span><span>${M(s[0])}</span></li>`).join('');
+$('gantt').addEventListener('click',e=>{const n=e.target.dataset?.wp;if(n)openWp(n)});
+
+/* Consortium */
+const F='Full Professor',A='Associate Professor',Q='Researcher',P='PhD student';
+const U=[
+['University of Turin','Turin','Text analysis and machine learning, company disclosures, job vacancies, procurement data and links between patents and firms.',47.9,111.5,-10,-18,'start',[['Francesco Quatraro',F,'https://sites.google.com/site/francescoquatraro'],['Gianluca Orsatti',A],['Stefano Dughera',Q],['Giuseppe Pernagallo',Q],['Viviana Mirenzi',P]],'francesco.quatraro@unito.it',2,42],
+['University of Milano-Bicocca','Milan','Critical raw material patents, differences between materials, and networks linking science and technology.',104.4,89,14,-14,'start',[['Claudia Ghisetti',A,'https://sites.google.com/site/claudiaghisetti/'],['Giuseppe Vittucci Marzetti',F],['Sofia Cantù',P]],'claudia.ghisetti@unimib.it',1,24],
+['University of Ferrara','Ferrara','Circular economy, eco-innovation, firm behaviour, organisational change, labour and skills, and regional environmental models.',194,123,14,6,'start',[['Massimiliano Mazzanti',F,'https://docente.unife.it/massimiliano.mazzanti'],['Antonio Musolesi',F],["Nicolò Barbieri",A],['Emy Zecca',Q]],'mzzmsm@unife.it',2,36,'Coordinator'],
+['Roma Tre University','Rome','Critical raw material value chains, climate, trade and energy scenarios, distributional effects and digital infrastructure.',225.5,272,-14,6,'end',[['Valeria Costantini',F,'https://sites.google.com/view/valeriacostantini/home'],['Francesco Crespi',F],['Eleonora Pierucci',F],['Elena Paglialunga',A],['Elina De Simone',A]],'valeria.costantini@uniroma3.it',2,36,'Co-coordinator'],
+['University of Molise','Campobasso','Territorial policy intelligence, predictive models, web and social media data, dashboards and early-warning tools.',306.9,287,14,-6,'start',[['Giuliano Resce',A,'https://www.giulianoresce.it/'],['Claudio Lupi',F],['Nicola Caravaggio',Q],['Roberta Di Stefano',Q],['Domenico Scalera',F+', University of Sannio']],'giuliano.resce@unimol.it',1,24],
+['University of Naples Parthenope','Naples','Electricity markets, price resilience, renewable energy and the material demand of the power system.',291.7,323,-14,16,'end',[['Alessandro Sapio',F,'https://www.uniparthenope.it/Portale-Ateneo/organigramma/2305'],['Rita Lamboglia',F],['Rita De Siano',A],['Antonio Thomas',A]],'alessandro.sapio@uniparthenope.it',1,24]];
+$('pins').innerHTML=U.map(u=>`<circle cx="${u[3]}" cy="${u[4]}" r="8" fill="var(--cu)" stroke="#10153f" stroke-width="2.5"/><text x="${u[3]+u[5]}" y="${u[4]+u[6]}" text-anchor="${u[7]}">${u[1]}</text>`).join('');
+$('units').innerHTML=U.map(u=>`<section class="un"><h3>${u[0]}${u[12]?` <span class="role">${u[12]}</span>`:''}</h3><p>${u[2]}</p><ul>${u[8].map((p,i)=>`<li>${p[2]?`<a href="${p[2]}"><b>${p[0]}</b></a>`:p[0]}<span>${p[1]}${i?'':u[12]==='Coordinator'?', principal investigator':', unit lead'}</span></li>`).join('')}</ul></section>`).join('');
+$('board').innerHTML=[['Alessandro Rinaldi','Centro Studi delle Camere di Commercio Guglielmo Tagliacarne'],['Alberto Cavazzini','CREA'],['Livio Romano','Cassa Depositi e Prestiti'],['Chiara Martini','ENEA'],['Enrica Maria Martino','Ragioneria Generale dello Stato, Ministry of Economy and Finance'],['Daria Ciriaci','Joint Research Centre, Seville']].map(b=>`<p><b>${b[0]}</b>${b[1]}</p>`).join('');
+$('jobs').tBodies[0].innerHTML=U.map(u=>`<tr><td>${u[0]}</td><td>${u[10]} contract${u[10]>1?'s':''}</td><td>${u[11]} months</td></tr>`).join('');
+$('fu').innerHTML=U.map(u=>`<li>${u[0]}</li>`).join('');
+$('ct').innerHTML=[U[2],U[3],U[0],U[1],U[4],U[5]].map(u=>`<div><h3>${u[8][0][0]}</h3><p>${u[12]?u[12]+', ':''}${u[0]}<br><a href="mailto:${u[9]}">${u[9]}</a></p></div>`).join('');
+
+/* Outputs */
+const list=k=>{$('dt').tBodies[0].innerHTML=D.filter(d=>!k||d[3]===k).sort((a,b)=>a[2]-b[2]).map(d=>`<tr><td>${d[1]}</td><td>WP${d[0][0]} ${W[d[0][0]-1][0]}</td><td>${M(d[2])}</td><td>${DONE['D'+d[0]]?`<a href="${DONE['D'+d[0]]}">Open D${d[0]}</a>`:'Planned'}</td></tr>`).join('');[...$('ch').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===k))};
+$('ch').innerHTML=K.map((k,i)=>`<button id="k${i}">${k} (${i?D.filter(d=>d[3]===i).length:D.length})</button>`).join('');
+K.forEach((_,i)=>$('k'+i).addEventListener('click',()=>list(i)));list(0);
+$('pub').innerHTML=[
+['“Local Heroes”: Construction firms pioneering circular innovation','Chioatto, Montanaro, Mazzanti','Ecological Economics',2026,'10.1016/j.ecolecon.2025.108862'],
+['Measuring corporate alignment with the circular economy: a text-based circularity index from mandatory non-financial disclosures','Pernagallo, Quatraro, Rubichi','Business Strategy and the Environment',2026,'10.1002/bse.70791'],
+['The determinants of health expenditure: a machine learning approach','Caravaggio, Lagravinese, Resce','Empirical Economics',2026,'10.1007/s00181-025-02854-6'],
+['The skill requirements of the circular economy','Buyukyazici, Quatraro','Ecological Economics',2025,'10.1016/j.ecolecon.2025.108559'],
+['Modelling green knowledge production and environmental policies with semiparametric panel data regression models','Musolesi, Golinelli, Mazzanti','Empirical Economics',2025,'10.1007/s00181-024-02634-8'],
+['The determinants of missed funding: predicting the paradox of increased need and reduced allocation','Di Stefano, Resce','Journal of Economic Behavior & Organization',2025,'10.1016/j.jebo.2025.106910'],
+['Leveraging on circular economy technologies for recombinant dynamics: do localised knowledge and digital complementarities matter?','Fusillo, Quatraro, Santhià','Regional Studies',2024,'10.1080/00343404.2024.2329255'],
+['The environmental effects of the “twin” green and digital transition in European regions','Bianchini, Damioli, Ghisetti','Environmental & Resource Economics',2023,'10.1007/s10640-022-00741-7'],
+['We’re in this together: sustainable energy and economic competitiveness in the EU','Consoli, Costantini, Paglialunga','Research Policy',2023,'10.1016/j.respol.2022.104644'],
+['Spatial merit order effects of renewables in the Italian power exchange','De Siano, Sapio','Energy Economics',2022,'10.1016/j.eneco.2022.105827']
+].map(p=>`<li><a href="https://doi.org/${p[4]}">${p[0]}</a><span class="m">${p[1]} (${p[3]}). ${p[2]}</span></li>`).join('');
+
+/* News */
+$('news').innerHTML=NEWS.map(n=>`<article class="nw"><div><h3>${n.t}</h3>${n.d?`<p class="m">${n.d}</p>`:""}</div><p>${n.p}</p></article>`).join('');
+$('ev').innerHTML=[['Stakeholder workshops and policy dialogues','Held once the first validated indicators are available, with regional evidence sessions and feedback on the dashboards.',24,36],['Public webinars and dashboard demonstrations','Open sessions on selected findings for non-academic audiences, with infographics and short posts.',24,36],['Policy roadmaps','Drafting of recommendations at European, national and regional level.',28,36]].map(e=>`<li><h3>${e[0]}</h3><p>${e[1]} <span class="m">${R(e[2],e[3])}.</span></p></li>`).join('');
+if(CUP){$('code').textContent+=', CUP '+CUP;$('fund').insertAdjacentHTML('beforeend',`<div><dt>CUP</dt><dd>${CUP}</dd></div>`)}
+
+/* Pages: #home, #research, #workplan (or #wp1 to #wp6), #team, #outputs, #news */
+const V=['home','research','workplan','team','outputs','news'];
+const openWp=n=>{document.querySelectorAll('#wps details').forEach(d=>d.open=d.id==='d'+n);$('d'+n).scrollIntoView({block:'start'})};
+const route=()=>{const h=location.hash.slice(1),wp=/^wp[1-6]$/.test(h)?h[2]:0,v=wp?'workplan':V.includes(h)?h:'home';
+V.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+v;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-40});
+wp?openWp(wp):scrollTo(0,0)};
+$('d1').open=true;addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
